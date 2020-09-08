@@ -5,6 +5,8 @@
 
 > Main points: 
 * `textContent`, `Math.floor`, `Math.random`, `.length`, 
-* `document.body.style.backgroundColor`, `document.getElementById`, `document.querySelector`
+* `document.body.style.backgroundColor`, 
+* `document.getElementById`, 
+* `document.querySelector`
 
 ***
